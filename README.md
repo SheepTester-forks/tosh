@@ -39,7 +39,7 @@ Running
 git clone --recursive https://github.com/tjvr/tosh2
 cd tosh2
 echo ';window.P = P' >> phosphorus/phosphorus.js
-yarn
+npm install
 yarn grammar && yarn test
 yarn start
 ```

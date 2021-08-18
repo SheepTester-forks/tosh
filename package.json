@@ -20,9 +20,9 @@
     "codemirror": "^5.25.0",
     "jszip": "^2",
     "moo": "^0.4.2",
-    "nearley": "git://github.com/hardmath123/nearley.git#05e4c47",
-    "nearley-reverse": "git://github.com/tjvr/nearley-reverse.git#f32249d",
-    "v2": "git://github.com/nathan/v2.git#03984d2"
+    "nearley": "github:hardmath123/nearley#05e4c4745d825724a5099d5c05e0525ac7dc5e1b",
+    "nearley-reverse": "github:tjvr/nearley-reverse#f32249d3da0c21b0dfa95bd94d33530c86624b5c",
+    "v2": "github:tjvr/v2#03984d27f7d1f8ff95098559c46255b13401f552"
   },
   "devDependencies": {
     "babel-core": "^6.24.1",
